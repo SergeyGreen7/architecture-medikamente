@@ -1,0 +1,16 @@
+{
+  "purpose": "lab_order",
+  "recipient": "laboratory",
+  "sources": {
+    "D01.full_name": ["Data.Identity"],
+    "D01.phone": ["Data.Contact"],
+    "D05.order_token": ["Data.Link", "Data.Visit"],
+    "D05.test_code": ["Data.Health", "Data.Visit"],
+    "D06.diagnosis": ["Data.Health", "Data.Visit"]
+  },
+  "allowed_fields": {
+    "order_token": "D05.order_token",
+    "test_code": "D05.test_code"
+  },
+  "allowed_tags": ["Data.Link", "Data.Visit", "Data.Health"]
+}

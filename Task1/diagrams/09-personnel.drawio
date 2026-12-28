@@ -1,0 +1,137 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" pages="2">
+  <diagram name="As-Is" id="as-is-09-personnel">
+    <mxGraphModel dx="1560" dy="484" grid="0" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1560" pageHeight="484" math="0" shadow="0" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="&lt;div style=&quot;font-size:27px;color:#222222;font-weight:bold;line-height:1.26&quot;&gt;Кадровый учёт (As-Is)&lt;/div&gt;" style="html=1;whiteSpace=wrap;fontFamily=Arial;align=center;verticalAlign=middle;spacing=0;text;strokeColor=none;fillColor=none;align=center;connectable=0;" parent="1" vertex="1">
+          <mxGeometry x="46" y="8" width="1468" height="39" as="geometry" />
+        </mxCell>
+        <mxCell id="p1" value="&lt;div style=&quot;font-size:21px;color:#222222;font-weight:bold;line-height:1.26&quot;&gt;9.1  Внести сведения о работе&lt;/div&gt;&lt;div style=&quot;font-size:1px;line-height:7px&quot;&gt;&amp;nbsp;&lt;/div&gt;&lt;div style=&quot;font-size:17px;color:#222222;font-weight:normal;line-height:1.26&quot;&gt;Бухгалтер · кадровый учёт&lt;/div&gt;" style="html=1;whiteSpace=wrap;fontFamily=Arial;align=center;verticalAlign=middle;spacing=0;rounded=1;arcSize=14;strokeColor=#6C8EBF;strokeWidth=1.5;fillColor=#DAE8FC;" parent="1" vertex="1">
+          <mxGeometry x="610" y="82" width="340" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="l1" value="&lt;div style=&quot;font-size:21px;color:#222222;font-weight:normal;line-height:1.26&quot;&gt;Работник&lt;/div&gt;" style="html=1;whiteSpace=wrap;fontFamily=Arial;align=center;verticalAlign=middle;spacing=0;rounded=0;strokeColor=#555555;strokeWidth=1.4;fillColor=#FFFFFF;" parent="1" vertex="1">
+          <mxGeometry x="46" y="82" width="272" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="f1" value="&lt;div style=&quot;font-size:18px;color:#222222;font-weight:normal;line-height:1.26&quot;&gt;Данные о работнике&lt;/div&gt;" style="edgeStyle=none;rounded=0;html=1;fontFamily=Arial;align=center;verticalAlign=middle;endArrow=classic;endFill=1;endSize=9;strokeColor=#424242;strokeWidth=1.5;exitX=1;exitY=0.57;exitPerimeter=0;entryX=0;entryY=0.57;entryPerimeter=0;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" source="l1" target="p1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r1" value="&lt;div style=&quot;font-size:20px;color:#222222;font-weight:normal;line-height:1.26&quot;&gt;D10  Кадры в 1С&lt;/div&gt;&lt;div style=&quot;font-size:1px;line-height:6px&quot;&gt;&amp;nbsp;&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#444444;font-weight:normal;line-height:1.26&quot;&gt;Бухгалтерия · файловая база&lt;/div&gt;" style="html=1;whiteSpace=wrap;fontFamily=Arial;align=center;verticalAlign=middle;spacing=0;shape=partialRectangle;left=0;right=0;top=1;bottom=1;strokeColor=#454545;strokeWidth=1.6;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="1242" y="82" width="272" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="f2" value="&lt;div style=&quot;font-size:18px;color:#222222;font-weight:normal;line-height:1.26&quot;&gt;Карточка сотрудника&lt;/div&gt;" style="edgeStyle=none;rounded=0;html=1;fontFamily=Arial;align=center;verticalAlign=middle;endArrow=classic;endFill=1;endSize=9;strokeColor=#424242;strokeWidth=1.5;exitX=0;exitY=0.88;exitPerimeter=0;entryX=1;entryY=0.88;entryPerimeter=0;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" source="r1" target="p1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f3" value="&lt;div style=&quot;font-size:18px;color:#222222;font-weight:normal;line-height:1.26&quot;&gt;Сведения о трудоустройстве&lt;/div&gt;" style="edgeStyle=none;rounded=0;html=1;fontFamily=Arial;align=center;verticalAlign=middle;endArrow=classic;endFill=1;endSize=9;strokeColor=#424242;strokeWidth=1.5;exitX=1;exitY=0.29;exitPerimeter=0;entryX=0;entryY=0.29;entryPerimeter=0;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" source="p1" target="r1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f4" value="&lt;div style=&quot;font-size:18px;color:#222222;font-weight:normal;line-height:1.26&quot;&gt;Кадровая запись&lt;/div&gt;" style="edgeStyle=none;rounded=0;html=1;fontFamily=Arial;align=center;verticalAlign=middle;endArrow=classic;endFill=1;endSize=9;strokeColor=#424242;strokeWidth=1.5;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" source="p1" target="p2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p2" value="&lt;div style=&quot;font-size:20px;color:#222222;font-weight:bold;line-height:1.26&quot;&gt;9.2  Учесть изменение условий&lt;/div&gt;&lt;div style=&quot;font-size:1px;line-height:7px&quot;&gt;&amp;nbsp;&lt;/div&gt;&lt;div style=&quot;font-size:17px;color:#222222;font-weight:normal;line-height:1.26&quot;&gt;Бухгалтер · 1С&lt;/div&gt;" style="html=1;whiteSpace=wrap;fontFamily=Arial;align=center;verticalAlign=middle;spacing=0;rounded=1;arcSize=14;strokeColor=#6C8EBF;strokeWidth=1.5;fillColor=#DAE8FC;" parent="1" vertex="1">
+          <mxGeometry x="610" y="334" width="340" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="l2" value="&lt;div style=&quot;font-size:21px;color:#222222;font-weight:normal;line-height:1.26&quot;&gt;Бухгалтер&lt;/div&gt;" style="html=1;whiteSpace=wrap;fontFamily=Arial;align=center;verticalAlign=middle;spacing=0;rounded=0;strokeColor=#555555;strokeWidth=1.4;fillColor=#FFFFFF;" parent="1" vertex="1">
+          <mxGeometry x="46" y="334" width="272" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="f5" value="&lt;div style=&quot;font-size:18px;color:#222222;font-weight:normal;line-height:1.26&quot;&gt;Основание изменения&lt;/div&gt;" style="edgeStyle=none;rounded=0;html=1;fontFamily=Arial;align=center;verticalAlign=middle;endArrow=classic;endFill=1;endSize=9;strokeColor=#424242;strokeWidth=1.5;exitX=1;exitY=0.29;exitPerimeter=0;entryX=0;entryY=0.29;entryPerimeter=0;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" source="l2" target="p2">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f6" value="&lt;div style=&quot;font-size:18px;color:#222222;font-weight:normal;line-height:1.26&quot;&gt;Сведения для расчёта&lt;/div&gt;" style="edgeStyle=none;rounded=0;html=1;fontFamily=Arial;align=center;verticalAlign=middle;endArrow=classic;endFill=1;endSize=9;strokeColor=#424242;strokeWidth=1.5;exitX=0;exitY=0.88;exitPerimeter=0;entryX=1;entryY=0.88;entryPerimeter=0;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" source="p2" target="l2">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r2" value="&lt;div style=&quot;font-size:20px;color:#222222;font-weight:normal;line-height:1.26&quot;&gt;D10  Кадры в 1С&lt;/div&gt;&lt;div style=&quot;font-size:1px;line-height:6px&quot;&gt;&amp;nbsp;&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#444444;font-weight:normal;line-height:1.26&quot;&gt;Тот же раздел кадров&lt;/div&gt;" style="html=1;whiteSpace=wrap;fontFamily=Arial;align=center;verticalAlign=middle;spacing=0;shape=partialRectangle;left=0;right=0;top=1;bottom=1;strokeColor=#454545;strokeWidth=1.6;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="1242" y="334" width="272" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="f7" value="&lt;div style=&quot;font-size:18px;color:#222222;font-weight:normal;line-height:1.26&quot;&gt;Действующие условия&lt;/div&gt;" style="edgeStyle=none;rounded=0;html=1;fontFamily=Arial;align=center;verticalAlign=middle;endArrow=classic;endFill=1;endSize=9;strokeColor=#424242;strokeWidth=1.5;exitX=0;exitY=0.88;exitPerimeter=0;entryX=1;entryY=0.88;entryPerimeter=0;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" source="r2" target="p2">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f8" value="&lt;div style=&quot;font-size:18px;color:#222222;font-weight:normal;line-height:1.26&quot;&gt;Новые условия и дата&lt;/div&gt;" style="edgeStyle=none;rounded=0;html=1;fontFamily=Arial;align=center;verticalAlign=middle;endArrow=classic;endFill=1;endSize=9;strokeColor=#424242;strokeWidth=1.5;exitX=1;exitY=0.29;exitPerimeter=0;entryX=0;entryY=0.29;entryPerimeter=0;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" source="p2" target="r2">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Предлагаемая защита" id="to-be-09-personnel">
+    <mxGraphModel dx="1560" dy="484" grid="0" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1560" pageHeight="484" math="0" shadow="0" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="&lt;div style=&quot;font-size:27px;color:#222222;font-weight:bold;line-height:1.26&quot;&gt;Кадровый учёт (To-Be)&lt;/div&gt;" style="html=1;whiteSpace=wrap;fontFamily=Arial;align=center;verticalAlign=middle;spacing=0;text;strokeColor=none;fillColor=none;align=center;connectable=0;" parent="1" vertex="1">
+          <mxGeometry x="46" y="8" width="1468" height="39" as="geometry" />
+        </mxCell>
+        <mxCell id="p1" value="&lt;div style=&quot;font-size:21px;color:#222222;font-weight:bold;line-height:1.26&quot;&gt;9.1  Внести сведения о работе&lt;/div&gt;&lt;div style=&quot;font-size:1px;line-height:7px&quot;&gt;&amp;nbsp;&lt;/div&gt;&lt;div style=&quot;font-size:17px;color:#222222;font-weight:normal;line-height:1.26&quot;&gt;Уполномоченный сотрудник&lt;/div&gt;" style="html=1;whiteSpace=wrap;fontFamily=Arial;align=center;verticalAlign=middle;spacing=0;rounded=1;arcSize=14;strokeColor=#6C8EBF;strokeWidth=1.5;fillColor=#DAE8FC;" parent="1" vertex="1">
+          <mxGeometry x="610" y="82" width="340" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="l1" value="&lt;div style=&quot;font-size:21px;color:#222222;font-weight:normal;line-height:1.26&quot;&gt;Работник&lt;/div&gt;" style="html=1;whiteSpace=wrap;fontFamily=Arial;align=center;verticalAlign=middle;spacing=0;rounded=0;strokeColor=#555555;strokeWidth=1.4;fillColor=#FFFFFF;" parent="1" vertex="1">
+          <mxGeometry x="46" y="82" width="272" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="f1" value="&lt;div style=&quot;font-size:18px;color:#222222;font-weight:normal;line-height:1.26&quot;&gt;Данные о работнике&lt;/div&gt;&lt;div style=&quot;font-size:1px;line-height:1px&quot;&gt;&amp;nbsp;&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#186448;font-weight:normal;line-height:1.26&quot;&gt;Обязательные реквизиты&lt;/div&gt;" style="edgeStyle=none;rounded=0;html=1;fontFamily=Arial;align=center;verticalAlign=middle;endArrow=classic;endFill=1;endSize=9;strokeColor=#424242;strokeWidth=1.5;exitX=1;exitY=0.57;exitPerimeter=0;entryX=0;entryY=0.57;entryPerimeter=0;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" source="l1" target="p1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-27" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r1" value="&lt;div style=&quot;font-size:20px;color:#222222;font-weight:normal;line-height:1.26&quot;&gt;D10  Кадры в 1С&lt;/div&gt;&lt;div style=&quot;font-size:1px;line-height:6px&quot;&gt;&amp;nbsp;&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#186448;font-weight:normal;line-height:1.26&quot;&gt;Шифрование · кадровая роль&lt;/div&gt;" style="html=1;whiteSpace=wrap;fontFamily=Arial;align=center;verticalAlign=middle;spacing=0;shape=partialRectangle;left=0;right=0;top=1;bottom=1;strokeColor=#454545;strokeWidth=1.6;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="1242" y="82" width="272" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="f2" value="&lt;div style=&quot;font-size:18px;color:#222222;font-weight:normal;line-height:1.26&quot;&gt;Карточка сотрудника&lt;/div&gt;&lt;div style=&quot;font-size:1px;line-height:1px&quot;&gt;&amp;nbsp;&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#186448;font-weight:normal;line-height:1.26&quot;&gt;Аудит чтения&lt;/div&gt;" style="edgeStyle=none;rounded=0;html=1;fontFamily=Arial;align=center;verticalAlign=middle;endArrow=classic;endFill=1;endSize=9;strokeColor=#424242;strokeWidth=1.5;exitX=0;exitY=0.88;exitPerimeter=0;entryX=1;entryY=0.88;entryPerimeter=0;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" source="r1" target="p1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-27" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f3" value="&lt;div style=&quot;font-size:18px;color:#222222;font-weight:normal;line-height:1.26&quot;&gt;Сведения о трудоустройстве&lt;/div&gt;&lt;div style=&quot;font-size:1px;line-height:1px&quot;&gt;&amp;nbsp;&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#186448;font-weight:normal;line-height:1.26&quot;&gt;Минимум для учёта&lt;/div&gt;" style="edgeStyle=none;rounded=0;html=1;fontFamily=Arial;align=center;verticalAlign=middle;endArrow=classic;endFill=1;endSize=9;strokeColor=#424242;strokeWidth=1.5;exitX=1;exitY=0.29;exitPerimeter=0;entryX=0;entryY=0.29;entryPerimeter=0;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" source="p1" target="r1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-27" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f4" value="&lt;div style=&quot;font-size:18px;color:#222222;font-weight:normal;line-height:1.26&quot;&gt;ID работника и условия труда&lt;/div&gt;&lt;div style=&quot;font-size:1px;line-height:1px&quot;&gt;&amp;nbsp;&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#186448;font-weight:normal;line-height:1.26&quot;&gt;Без копий документов&lt;/div&gt;" style="edgeStyle=none;rounded=0;html=1;fontFamily=Arial;align=center;verticalAlign=middle;endArrow=classic;endFill=1;endSize=9;strokeColor=#424242;strokeWidth=1.5;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" source="p1" target="p2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p2" value="&lt;div style=&quot;font-size:20px;color:#222222;font-weight:bold;line-height:1.26&quot;&gt;9.2  Учесть изменение условий&lt;/div&gt;&lt;div style=&quot;font-size:1px;line-height:7px&quot;&gt;&amp;nbsp;&lt;/div&gt;&lt;div style=&quot;font-size:17px;color:#222222;font-weight:normal;line-height:1.26&quot;&gt;Кадровая роль · контроль прав&lt;/div&gt;" style="html=1;whiteSpace=wrap;fontFamily=Arial;align=center;verticalAlign=middle;spacing=0;rounded=1;arcSize=14;strokeColor=#6C8EBF;strokeWidth=1.5;fillColor=#DAE8FC;" parent="1" vertex="1">
+          <mxGeometry x="610" y="334" width="340" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="l2" value="&lt;div style=&quot;font-size:21px;color:#222222;font-weight:normal;line-height:1.26&quot;&gt;Бухгалтер&lt;/div&gt;" style="html=1;whiteSpace=wrap;fontFamily=Arial;align=center;verticalAlign=middle;spacing=0;rounded=0;strokeColor=#555555;strokeWidth=1.4;fillColor=#FFFFFF;" parent="1" vertex="1">
+          <mxGeometry x="46" y="334" width="272" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="f5" value="&lt;div style=&quot;font-size:18px;color:#222222;font-weight:normal;line-height:1.26&quot;&gt;Основание изменения&lt;/div&gt;&lt;div style=&quot;font-size:1px;line-height:1px&quot;&gt;&amp;nbsp;&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#186448;font-weight:normal;line-height:1.26&quot;&gt;Проверка полномочий&lt;/div&gt;" style="edgeStyle=none;rounded=0;html=1;fontFamily=Arial;align=center;verticalAlign=middle;endArrow=classic;endFill=1;endSize=9;strokeColor=#424242;strokeWidth=1.5;exitX=1;exitY=0.29;exitPerimeter=0;entryX=0;entryY=0.29;entryPerimeter=0;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" source="l2" target="p2">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-27" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f6" value="&lt;div style=&quot;font-size:18px;color:#222222;font-weight:normal;line-height:1.26&quot;&gt;Сведения для расчёта&lt;/div&gt;&lt;div style=&quot;font-size:1px;line-height:1px&quot;&gt;&amp;nbsp;&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#186448;font-weight:normal;line-height:1.26&quot;&gt;Только расчётчику&lt;/div&gt;" style="edgeStyle=none;rounded=0;html=1;fontFamily=Arial;align=center;verticalAlign=middle;endArrow=classic;endFill=1;endSize=9;strokeColor=#424242;strokeWidth=1.5;exitX=0;exitY=0.88;exitPerimeter=0;entryX=1;entryY=0.88;entryPerimeter=0;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" source="p2" target="l2">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-27" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r2" value="&lt;div style=&quot;font-size:20px;color:#222222;font-weight:normal;line-height:1.26&quot;&gt;D10  Кадры в 1С&lt;/div&gt;&lt;div style=&quot;font-size:1px;line-height:6px&quot;&gt;&amp;nbsp;&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#186448;font-weight:normal;line-height:1.26&quot;&gt;Версионность · срок хранения&lt;/div&gt;" style="html=1;whiteSpace=wrap;fontFamily=Arial;align=center;verticalAlign=middle;spacing=0;shape=partialRectangle;left=0;right=0;top=1;bottom=1;strokeColor=#454545;strokeWidth=1.6;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="1242" y="334" width="272" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="f7" value="&lt;div style=&quot;font-size:18px;color:#222222;font-weight:normal;line-height:1.26&quot;&gt;Действующие условия&lt;/div&gt;&lt;div style=&quot;font-size:1px;line-height:1px&quot;&gt;&amp;nbsp;&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#186448;font-weight:normal;line-height:1.26&quot;&gt;Ролевой доступ&lt;/div&gt;" style="edgeStyle=none;rounded=0;html=1;fontFamily=Arial;align=center;verticalAlign=middle;endArrow=classic;endFill=1;endSize=9;strokeColor=#424242;strokeWidth=1.5;exitX=0;exitY=0.88;exitPerimeter=0;entryX=1;entryY=0.88;entryPerimeter=0;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" source="r2" target="p2">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-27" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f8" value="&lt;div style=&quot;font-size:18px;color:#222222;font-weight:normal;line-height:1.26&quot;&gt;Новые условия и дата&lt;/div&gt;&lt;div style=&quot;font-size:1px;line-height:1px&quot;&gt;&amp;nbsp;&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#186448;font-weight:normal;line-height:1.26&quot;&gt;Аудит изменений&lt;/div&gt;" style="edgeStyle=none;rounded=0;html=1;fontFamily=Arial;align=center;verticalAlign=middle;endArrow=classic;endFill=1;endSize=9;strokeColor=#424242;strokeWidth=1.5;exitX=1;exitY=0.29;exitPerimeter=0;entryX=0;entryY=0.29;entryPerimeter=0;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" source="p2" target="r2">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-27" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
